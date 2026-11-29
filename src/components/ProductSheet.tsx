@@ -26,8 +26,8 @@ function Body({ p, start, done }: { p: Product; start: number; done: () => void 
   };
   return (
     <>
-      <div className="overflow-y-auto overscroll-contain">
-        <div className={p.cat === "pizza" || img ? "relative flex h-60 items-center justify-center overflow-hidden bg-coal md:h-72" : "h-12"}>
+      <div className="noscroll overflow-y-auto overscroll-contain">
+        <div className={p.cat === "pizza" || img ? `relative flex h-60 items-center justify-center overflow-hidden md:h-72 ${p.cat === "pizza" ? "rays" : "bg-paper"}` : "h-12"}>
           {p.cat === "pizza" ? <PizzaLive recipe={recipe} seed={p.id} label={p.name} className="absolute left-1/2 top-1 h-auto w-[min(108%,500px)] max-w-none -translate-x-1/2 md:top-2" /> : img && <Photo src={img} eager className="absolute inset-0 h-full w-full object-cover" />}
         </div>
         <div className="px-5 pb-6 pt-5 md:px-8">

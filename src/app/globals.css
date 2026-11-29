@@ -30,3 +30,4 @@ button, a, label, summary { touch-action: manipulation; } button:not(:disabled),
 .dot { width: 7px; height: 7px; border-radius: 9px; background: var(--color-dim); animation: bounceDot 1.1s infinite; }
 @keyframes pulseRing { to { box-shadow: 0 0 0 14px rgb(207 58 39 / 0); } } .rec { box-shadow: 0 0 0 0 rgb(207 58 39 / .6); animation: pulseRing 1.1s infinite; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } .ember { display: none; } }
+.rays { background: repeating-conic-gradient(from 0deg at 50% 100%, rgb(255 225 150 / .13) 0deg 7.5deg, transparent 7.5deg 15deg), radial-gradient(circle at 50% 100%, #f28a4b 0%, #dc4a32 48%, #b92f1f 100%); }

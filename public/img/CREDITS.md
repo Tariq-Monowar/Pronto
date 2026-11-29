@@ -1,0 +1,20 @@
+Unsplash photos (Unsplash License), illustrative only:
+- calzone.webp: https://images.unsplash.com/photo-1753656681797-3234c89d6d4d
+- burger.webp: https://images.unsplash.com/photo-1586190848861-99aa4a171e90
+- wings.webp: https://images.unsplash.com/photo-1608039755401-742074f0548d
+- doner.webp: https://images.unsplash.com/photo-1699728088614-7d1d4277414b
+- durum.webp: https://images.unsplash.com/photo-1676300187013-7540d4e9440d
+- shaslick.webp: https://images.unsplash.com/photo-1626323109252-0adb3b46692b
+- falafel.webp: https://images.unsplash.com/photo-1593001872095-7d5b3868fb1d
+- fries.webp: https://images.unsplash.com/photo-1630384060421-cb20d0e0649d
+- salad.webp: https://images.unsplash.com/photo-1572357176061-7c96fd2af22f
+- kapsalon.webp: https://images.unsplash.com/photo-1666304752980-678d5c35c911
+- turks.webp: https://images.unsplash.com/photo-1777891257696-29f0d175f236
+- penne.webp: https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9
+- cream.webp: https://images.unsplash.com/photo-1612152328178-4a6c83d96429
+- spaghetti.webp: https://images.unsplash.com/photo-1622973536968-3ead9e780960
+- tiramisu.webp: https://images.unsplash.com/photo-1766232333746-b0a2697d6d0d
+- schotel.webp: https://images.unsplash.com/photo-1653983194833-7a10838b12f4
+- oven.webp: https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296
+- sauces.webp: https://images.unsplash.com/photo-1563599175592-c58dc214deff
+- cola.webp: https://images.unsplash.com/photo-1624797375978-8c2f746bdd3a

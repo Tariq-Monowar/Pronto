@@ -1,0 +1,10 @@
+node_modules
+.next
+.next-test
+.env*
+!.env.example
+data/orders
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
